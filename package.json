@@ -1,0 +1,8 @@
+{
+  "name": "import-maps-versus-federation",
+  "private": true,
+  "scripts": {
+    "start:import-map": "npx --yes serve import-map-shell -p 5500",
+    "build:federation-sketch": "npm run build --prefix federation-sketch"
+  }
+}
