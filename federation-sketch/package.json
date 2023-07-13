@@ -1,0 +1,11 @@
+{
+  "name": "federation-sketch",
+  "private": true,
+  "scripts": {
+    "build": "webpack --mode production"
+  },
+  "devDependencies": {
+    "webpack": "5.76.3",
+    "webpack-cli": "5.0.1"
+  }
+}
