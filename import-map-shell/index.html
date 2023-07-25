@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>import map shell</title>
+    <script type="importmap">
+      {
+        "imports": {
+          "@lab/header": "./packages/header/index.js",
+          "@lab/main": "./packages/main/index.js"
+        }
+      }
+    </script>
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        max-width: 36rem;
+        margin: 1rem auto;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="header-slot"></div>
+    <div id="main-slot"></div>
+    <script type="module" src="./bootstrap.js"></script>
+  </body>
+</html>
